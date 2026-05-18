@@ -15,7 +15,8 @@ Rather than relying on a single algorithm, AIDRA integrates multiple AI paradigm
 
 * **Search & Planning (Routing)**
   * Implements dynamic **A* Search** with a custom heuristic that mathematically penalizes paths cutting through active hazard zones.
-  * Includes baseline comparisons against Breadth-First Search (BFS), Depth-First Search (DFS), Greedy Best-First, and Hill Climbing.
+  * Includes baseline comparisons against Breadth-First Search (BFS), Depth-First Search (DFS), Greedy Best-First, and Hill Climbing algorithms.
+  * 
 * **Machine Learning (Risk Oracle)**
   * Trains a **k-Nearest Neighbors (kNN)** and a **Gaussian Naive Bayes** model on synthetic disaster data (utilizing features like injury severity, age, and hazard proximity) to predict victim survival probability.
 * **Constraint Satisfaction Problem (CSP Resource Allocator)**
